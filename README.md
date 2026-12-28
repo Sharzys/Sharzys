@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.png" width="100%" alt="Sharon Mogoswana - Frontend Software Developer">
+  <img src="github-banner.png.png" width="100%" alt="Sharon Mogoswana - Frontend Software Developer">
 </p>
 
 # Hi, I'm Sharon Mogoswana 👋
