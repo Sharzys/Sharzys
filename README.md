@@ -14,20 +14,13 @@ I'm continuously developing my skills and exploring new ways to improve the user
 
 ---
 
-### 🛠️ Technologies & Tools
+<h3 align="center">🛠️ Technologies & Tools</h3>
 
-**Frontend Development**
-- HTML
-- CSS
-- JavaScript
-
-**Design & Prototyping**
-- Figma
-
-**Development Tools**
-- Git
-- GitHub
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,figma"
+  alt="HTML5, CSS3, JavaScript and Figma"
+  />
+</p>
 ---
 
 ### 🎯 What I'm Focused On
