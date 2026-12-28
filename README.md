@@ -32,7 +32,14 @@ I'm continuously developing my skills and exploring new ways to improve the user
 - Developing practical projects that solve real-world problems.
 
 ---
+### 📊 GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sharzys&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sharzys&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+---
 ### 🚀 Projects
 
 I'm working on building and improving projects that demonstrate my frontend development skills.
