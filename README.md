@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Sharon Mogoswana 👋
 
-<!--
-**Sharzys/Sharzys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Software Developer | IT Graduate
 
-Here are some ideas to get you started:
+I'm a passionate Frontend Software Developer interested in building modern, responsive and user-friendly web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming ideas into functional web interfaces through clean code, creative problem-solving and thoughtful design.
+
+I'm continuously developing my skills and exploring new ways to improve the user experience of web applications.
+
+---
+
+### 🛠️ Technologies & Tools
+
+**Frontend Development**
+- HTML5
+- CSS
+- JavaScript
+
+**Design & Prototyping**
+- Figma
+
+**Development Tools**
+- Git
+- GitHub
+
+---
+
+### 🎯 What I'm Focused On
+
+- Building responsive and accessible websites.
+- Improving my JavaScript and frontend development skills.
+- Creating clean and intuitive user interfaces.
+- Exploring modern web development practices.
+- Developing practical projects that solve real-world problems.
+
+---
+
+### 🚀 Projects
+
+I'm working on building and improving projects that demonstrate my frontend development skills.
+
+Explore my repositories below to see my development journey and projects.
+
+---
+
+### 📫 Let's Connect
+
+- **GitHub:** [@Sharzys](https://github.com/Sharzys)
+
+---
+
+*Always learning, building and improving. 💻*
