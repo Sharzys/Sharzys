@@ -13,7 +13,7 @@ I'm continuously developing my skills and exploring new ways to improve the user
 ### 🛠️ Technologies & Tools
 
 **Frontend Development**
-- HTML5
+- HTML
 - CSS
 - JavaScript
 
