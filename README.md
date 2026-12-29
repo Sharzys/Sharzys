@@ -14,14 +14,6 @@ I'm continuously developing my skills and exploring new ways to improve the user
 
 ---
 
-<h3 align="center">🛠️ Technologies & Tools</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,figma"
-  alt="HTML5, CSS3, JavaScript and Figma"
-  />
-</p>
----
 
 ### 🎯 What I'm Focused On
 
