@@ -13,8 +13,15 @@ I enjoy transforming ideas into functional web interfaces through clean code, cr
 I'm continuously developing my skills and exploring new ways to improve the user experience of web applications.
 
 ---
+</p>
+<h3 align="center">🛠️ Technologies & Tools</h3>
 
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,figma"
+  alt="HTML5, CSS3, JavaScript and Figma"
+  />
+</p>
+---
 ### 🎯 What I'm Focused On
 
 - Building responsive and accessible websites.
@@ -23,13 +30,6 @@ I'm continuously developing my skills and exploring new ways to improve the user
 - Exploring modern web development practices.
 - Developing practical projects that solve real-world problems.
 
----
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sharzys&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sharzys&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 ---
 ### 🚀 Projects
